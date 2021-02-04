@@ -27,4 +27,9 @@ Tengo 21 años, soy estudiante de ingeniería de sistemas de sexto semestre, me 
 En el recorrido de la carrera he sido alguien versátil para trabajar con gusto por diseñar, manejo lenguajes como c++, java y Python.
 
 
+Diego Alejandro Gartner Parra
+
+
+Soy estudiante de ingeniería de sistemas de sexto semestre, tengo 20 años, tengo como hobbies practicar tenis, me gustaría hacer énfasis en la rama de seguridad o en algo relacionado a la inteligencia artificial. A lo largo de la carrera he tenido la posibilidad de trabajar con diversos lenguajes de programación como C++, java y un poco de Python.
+
 
