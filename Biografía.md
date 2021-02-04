@@ -4,3 +4,10 @@
 Marco Antonio Valencia Dueñas
 
 Soy estudiante de Ingeniería de Sistemas de Quinto Semestre, estudie ingeniería electrónica en la universidad nacional durante un tiempo. Me gusta la seguridad informática, pertenecí al semillero de seguridad mientras era presencial y estuve en un evento virtual conjunto con el semillero de la universidad nacional acerca de este tema. Me gusta el voleibol y dibujar. En un futuro quisiera hacer empresa.
+
+
+
+David Santiago Suárez Barragán
+
+Soy estudiante de Ingeniería de Sistemas de Septimo Semestre,hago parte del grupo estudiantil capitulo Javeriano ACM, el cual por este año en curso ejerzo el cargo de vice-presidente, e participado en la maratón nacional de programación 2019 ICPC,también soy uno de los fundadores de Novaingenio (Consultoria de ingenieria Javeriana) haciendo parte como gerente de tecnologia y de operaciones. 
+
