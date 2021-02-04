@@ -5,7 +5,7 @@ Marco Antonio Valencia Dueñas
 
 Soy estudiante de Ingeniería de Sistemas de Quinto Semestre, estudie ingeniería electrónica en la universidad nacional durante un tiempo. Me gusta la seguridad informática, pertenecí al semillero de seguridad mientras era presencial y estuve en un evento virtual conjunto con el semillero de la universidad nacional acerca de este tema. Me gusta el voleibol y dibujar. En un futuro quisiera hacer empresa.
 
-
+![](blob:https://web.whatsapp.com/fddc074e-5e7b-432c-b567-e5ad0050252a)
 
 David Santiago Suárez Barragán
 
