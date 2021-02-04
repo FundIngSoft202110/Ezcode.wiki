@@ -21,7 +21,8 @@ Soy estudiante de Ingeniería de Sistemas de Septimo Semestre,participé en la m
 
 
 Juan David Ardila Paniagua.
-https://imgur.com/cePwdVf
+
+<a href="https://imgur.com/cePwdVf"><img src="https://i.imgur.com/cePwdVf.jpg?1" title="source: imgur.com" /></a>
 
 Tengo 21 años, soy estudiante de ingeniería de sistemas de sexto semestre, me considero una persona artística, entre mis pasatiempos esta la lectura y el hacer ejercicio. Me gustaría enfocar mi carrera por la rama de seguridad ya que me interesa ayudar, además de proyecto relacionados con el ambiente.
 En el recorrido de la carrera he sido alguien versátil para trabajar con gusto por diseñar, manejo lenguajes como c++, java y Python.
