@@ -32,3 +32,8 @@ Diego Alejandro Gartner Parra
 Soy estudiante de ingeniería de sistemas de sexto semestre, tengo 20 años, tengo como hobbies practicar tenis, me gustaría hacer énfasis en la rama de seguridad o en algo relacionado a la inteligencia artificial. A lo largo de la carrera he tenido la posibilidad de trabajar con diversos lenguajes de programación como C++, java y un poco de Python.
 
 
+
+Nicolás Ramos Bohórquez 
+
+Soy estudiante de sexto semestre de ingeniería de sistemas, tengo 22 años, tengo como hobbies jugar ultimate y videojuegos, me gustaría hacer énfasis en tema de ciencia de datos o sistemas de información y gestión. Durante la carrera he tenido la posibilidad de trabajar con diferentes lenguajes como c++, Java y Python. 
+
