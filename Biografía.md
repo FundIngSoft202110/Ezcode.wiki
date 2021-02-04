@@ -11,5 +11,5 @@ David Santiago Suárez Barragán
 
 
 
-Soy estudiante de Ingeniería de Sistemas de Septimo Semestre,fuí asistente  para curso de colegios en introducción a la programación en el 2018, participé en la maratón nacional de programación 2019 ICPC, actualmente soy vice-presidente del grupo estudiantil capitulo Javeriano ACM y soy uno de los fundadores de Novaingenio (Consultoria de ingenieria Javeriana) hago parte como gerente de tecnologia y de operaciones de esta. 
+Soy estudiante de Ingeniería de Sistemas de Septimo Semestre,fuí asistente  para curso de colegios en introducción a la programación en el 2018, participé en la maratón nacional de programación 2019 ICPC, actualmente soy vice-presidente del grupo estudiantil capitulo Javeriano ACM y soy uno de los fundadores de Novaingenio (Consultoria de ingenieria Javeriana) hago parte como gerente de tecnologia y de operaciones de esta, me interesa bastante las metodologias de organización y evaluación de proyectos. 
 
