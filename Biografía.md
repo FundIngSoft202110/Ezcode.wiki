@@ -13,3 +13,15 @@ David Santiago Suárez Barragán
 
 Soy estudiante de Ingeniería de Sistemas de Septimo Semestre,participé en la maratón nacional de programación 2019 ICPC, actualmente soy vice-presidente del grupo estudiantil capitulo Javeriano ACM y soy uno de los fundadores de Novaingenio (Consultoria de ingenieria Javeriana) hago parte como gerente de tecnologia y de operaciones de esta, me interesa bastante las metodologias de organización, OKR's y evaluación de proyectos, manejo el idioma portugués variante brasileña. 
 
+
+
+
+
+Juan David Ardila Paniagua.
+
+
+Tengo 21 años, soy estudiante de ingeniería de sistemas de sexto semestre, me considero una persona artística, entre mis pasatiempos esta la lectura y el hacer ejercicio. Me gustaría enfocar mi carrera por la rama de seguridad ya que me interesa ayudar, además de proyecto relacionados con el ambiente.
+En el recorrido de la carrera he sido alguien versátil para trabajar con gusto por diseñar, manejo lenguajes como c++, java y Python.
+
+
+
