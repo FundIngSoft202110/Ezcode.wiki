@@ -37,7 +37,7 @@ Nicolás Ramos Bohórquez
 
 Soy estudiante de sexto semestre de ingeniería de sistemas, tengo 22 años, tengo como hobbies jugar ultimate y videojuegos, me gustaría hacer énfasis en tema de ciencia de datos o sistemas de información y gestión. Durante la carrera he tenido la posibilidad de trabajar con diferentes lenguajes como c++, Java y Python. 
 
-![](https://drive.google.com/file/d/18hSh4sRmLjzxuU8-q5HgQPOKPUmHcdBd/view?usp=sharing)
-Daniel José Monsalve Guaracao
+![](https://avatars.githubusercontent.com/u/62121339?s=400&amp;u=cb75a5c3345b8f8e977cf0b426a5a743949ec980&amp;v=4)
+
 Soy Daniel José Monsalve Guaracao y estoy cursando mi sexto semestre de ingeniería de sistemas y tengo 20 años. Me gustan mucho los videojugos, las películas y las series animadas. Creo que a traves de estos medios se puede comunicar mensajes artísticamente. Me llama mucho la atención la inteligencia artificial y soy bueno escribiendo código en C++, Java y Python.
 
