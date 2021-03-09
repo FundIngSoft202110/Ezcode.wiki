@@ -1,0 +1,2 @@
+![Foto: Daniel Monsalve](https://ibb.co/Z1Hf1Gc)
+Soy Daniel José Monsalve Guaracao y estoy cursando mi sexto semestre de ingeniería de sistemas y tengo 20 años. Me gustan mucho los videojugos, las películas y las series animadas. Creo que a traves de estos medios se puede comunicar mensajes artísticamente. Me llama mucho la atención la inteligencia artificial y soy bueno escribiendo código en C++, Java y Python.
