@@ -31,7 +31,7 @@ Diego Alejandro Gartner Parra
 
 Soy estudiante de ingeniería de sistemas de sexto semestre, tengo 20 años, tengo como hobbies practicar tenis, me gustaría hacer énfasis en la rama de seguridad o en algo relacionado a la inteligencia artificial. A lo largo de la carrera he tenido la posibilidad de trabajar con diversos lenguajes de programación como C++, java y un poco de Python.
 
-![](https://drive.google.com/file/d/1tJbsZ_cyBVm6BSmsXnDRdOM-uaHAgfAF/view?usp=sharing)
+![File_000](https://user-images.githubusercontent.com/54920583/110534982-af34a700-80ed-11eb-9267-4f8309079d64.jpeg)
 
 Nicolás Ramos Bohórquez 
 
